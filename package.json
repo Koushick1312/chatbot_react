@@ -1,0 +1,15 @@
+{
+  "name": "pdf-rag-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx concurrently -k -n \"backend,frontend\" -c \"blue.bold,cyan.bold\" \"python app.py\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "python app.py",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "python app.py"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
